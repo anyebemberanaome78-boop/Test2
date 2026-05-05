@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">registration form</string>
+    <string name="school_logo_description">School Logo</string>
+    <string name="label_student_name">Student Name</string>
+    <string name="hint_student_name">Enter full name</string>
+    <string name="label_age">Age</string>
+    <string name="hint_age">Enter age</string>
+    <string name="label_class_level">Class Level</string>
+    <string name="hint_class_level">Enter class level (e.g., Grade 1)</string>
+    <string name="label_parent_contact">Parent Contact Number</string>
+    <string name="hint_parent_contact">Enter contact number</string>
+    <string name="btn_submit">Submit Registration</string>
+</resources>
